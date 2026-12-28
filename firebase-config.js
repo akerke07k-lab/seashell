@@ -8,5 +8,6 @@ export const firebaseConfig = {
   storageBucket: "mylife-2b535.firebasestorage.app",
   messagingSenderId: "427150826594",
   appId: "1:427150826594:web:4a321b1c01a44112cd053b"
+  measurementId: "G-RV13D3LH74"
 };
 export const isFirebaseConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId);
