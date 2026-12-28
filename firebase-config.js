@@ -2,11 +2,11 @@
 // Осы мәндер құпия емес (қауіпсіздікті firestore.rules қамтамасыз етеді).
 // Бос қалса, қосымша қонақ режимінде (localStorage) жұмыс істейді.
 export const firebaseConfig = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "ОСЫНДА_APIKEY_ҚОЙЫҢЫЗ",
+  authDomain: "mylife-2b535.firebaseapp.com",
+  projectId: "mylife-2b535",
+  storageBucket: "mylife-2b535.firebasestorage.app",
+  messagingSenderId: "427150826594",
+  appId: "1:427150826594:web:4a321b1c01a44112cd053b"
 };
 export const isFirebaseConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId);
